@@ -17,3 +17,13 @@ Ben is a mischievous, confident and silly person. He knows when to apply himself
 His goal in the game is to save his sister Bubbles by making his way through the 'Wow Packages' warehouse. Using the bouncing projectiles from his stolen R.T.S Cannon to destroy the defence systems stopping him from delving deeper into the facility and uncovering dark truths about the mega corporation.
 
 ## Bubbles Bouncer ##
+
+![Bubbles Bouncer](https://github.com/user-attachments/assets/0dccff3c-da2d-4faf-9757-4977dd558edf)
+
+> Image is concept art and does not reflect final product
+
+Bubbles Bouncer, younger sister of Ben Bouncer and the one who sets the games stakes in motion.
+
+Bubbles is a mischievous, carefree and brash person. She loves to put a splash of colour on things and has a bubbly personality, but if you get on her bad side you will see her temper. Often weilding her spray can not just as a creative tool but a weapon. 
+
+Bubbles spends a majority of the game being held captive by the main boss who taunts Ben Bouncer with her imprisonment. She was captured after spray painting a star icon on the side of the 'Wow Packages' warehouse and triggering an intruder alarm. But it is arguable the the boss is the main prisoner as Bubble taunts him and spray paints his metal plates from her cell to anger him.
