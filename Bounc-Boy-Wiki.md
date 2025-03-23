@@ -1,6 +1,6 @@
 Welcome to the BounceBoy_Game wiki!
 
-* Story
+* [[Story 
 * Aesthetics
 * Game Design
 * Naming Standard
