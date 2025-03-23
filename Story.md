@@ -7,3 +7,11 @@ Ben finds himself in the research and development wing of the warehouse, where h
 ## Ben Bouncer ##
 
 ![Ben Bouncer](https://github.com/user-attachments/assets/d1e0f484-1081-4326-a964-5acc7097b14d)
+
+> Image is concept art and does not reflect final product
+
+Ben Bouncer, older borther of Bubbles Bouncer and the playable character of the game.
+
+Ben is a mischievous, confident and silly person. He knows when to apply himself but have fun at the same time, in the context of the game he does this by toying with his enemies. Making quippy remarks, moving quicker than they can anticipate and just generally being a menace.
+
+His goal in the game is to save his sister Bubbles 
