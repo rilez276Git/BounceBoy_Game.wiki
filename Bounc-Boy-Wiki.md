@@ -1,7 +1,7 @@
 Welcome to the BounceBoy_Game wiki!
 
 * [Story](https://github.com/rilez276Git/BounceBoy_Game/wiki/Story)
-* Aesthetics
+* [Aesthetics](https://github.com/rilez276Git/BounceBoy_Game/wiki/Aesthetics)
 * Game Design
 * Naming Standard
 * Coding Standard
