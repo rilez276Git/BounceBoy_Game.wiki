@@ -74,7 +74,7 @@ All materials and textures used in game.
 ![materials](https://github.com/user-attachments/assets/ee803bc5-9583-437b-a403-89db319881a6)
 > Example of Materials inside Materials folder
 
-### Scripts Folder###
+### Scripts Folder ###
 All scripts are to be stored here.
 
 ![scripts](https://github.com/user-attachments/assets/cbcb2b50-41c1-44e6-96a2-8c737aa0d0fb)
