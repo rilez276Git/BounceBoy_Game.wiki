@@ -19,6 +19,24 @@ The design principles for level structure will be specified more in depth below 
 - Emphasis on pushing speed and intensity from player.
 
 
+## Bounce Boy Mechanics ##
+
+
+## Enemy Mechanics ##
+
+### Static Turret ###
+
+### Hidden Turret ###
+
+### Mohawk Tanks ###
+
+### Splitter Tank ### 
+
+
+## Level Design ##
+
+
+
 
 
 
