@@ -1,7 +1,7 @@
 Welcome to the BounceBoy_Game wiki!
 
 ![render1](https://github.com/user-attachments/assets/5ed23e4f-c345-42b8-8958-54d210ab8571)
-> Image is not representative of final product
+> Image is concept art and does not reflect final product
 
 * [Story](https://github.com/rilez276Git/BounceBoy_Game/wiki/Story)
 * [Aesthetics](https://github.com/rilez276Git/BounceBoy_Game/wiki/Aesthetics)
