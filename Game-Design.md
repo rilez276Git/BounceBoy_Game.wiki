@@ -12,5 +12,13 @@ The core game pillars of Bounce Boy are:
 - Action strategy gameplay.
 - Wacky style and aesthetics.
 
+### Gameplay and Flow ###
+The design principles will be specified more in depth below but the ultimate goal of each level is:
+- Maximum player engagement
+- Constant player Movement
+- Emphasise speed and intensity.
+
+
+
 
 
