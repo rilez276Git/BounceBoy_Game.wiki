@@ -50,6 +50,34 @@ Always use the default scene lighting unless otherwise specified in level design
 ![scene](https://github.com/user-attachments/assets/1ff7327e-49d8-47ce-91f8-79f4995cbd60)
 > Example workspace view shown above.
 
+## Folder Organisation ##
+
+The main folders are divided into:
+- Assets
+- Materials
+- Scripts
+
+### Assets Folder ###
+All 3D model assets, levels, characters.
+
+![assets](https://github.com/user-attachments/assets/681b7817-ba6c-4b9a-b1a4-fbdb13d390a2)
+> Example of 3D assets inside Assets folder
+
+
+### Materials Folder ###
+All materials and textures used in game.
+
+![materials](https://github.com/user-attachments/assets/ee803bc5-9583-437b-a403-89db319881a6)
+> Example of Materials inside Materials folder
+
+### Scripts Folder###
+All scripts are to be stored here.
+
+![scripts](https://github.com/user-attachments/assets/cbcb2b50-41c1-44e6-96a2-8c737aa0d0fb)
+> Example of Scripts inside Scripts folder
+
+
+
 
 
 
