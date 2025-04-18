@@ -41,4 +41,16 @@ We always attach our scripts and components to the empty mesh.
 > Scripts and components attached to the empty mesh as shown above. 
 
 
+## Scene Layout ##
+
+When Working in Unity scene always ensure the viewport is in perspective mode (as opposed to isometric).
+
+Always use the default scene lighting unless otherwise specified in level design plan.
+
+![scene](https://github.com/user-attachments/assets/1ff7327e-49d8-47ce-91f8-79f4995cbd60)
+> Example workspace view shown above.
+
+
+
+
 
