@@ -20,7 +20,15 @@ The design principles for level structure will be specified more in depth below 
 
 
 ## Bounce Boy Mechanics ##
+### Movement ###
 
+### Dash ###
+
+### Kick ###
+
+### RTS Canon ###
+
+### Damage ###
 
 
 ## Enemy Mechanics ##
@@ -35,6 +43,18 @@ The design principles for level structure will be specified more in depth below 
 
 
 ## Level Design ##
+
+### Core Principles ###
+
+### Conveyer Belts ###
+
+### Switches ###
+
+### Buttons ###
+
+### Doors ###
+
+### Exploding Objects ###
 
 
 
