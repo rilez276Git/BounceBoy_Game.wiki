@@ -1,2 +1,2 @@
 # Aesthetics #
-![](file:///C:/Users/35416925/Downloads/Untitled_Artwork.jpg)
+![Untitled_Artwork](https://github.com/user-attachments/assets/f7789b63-3faf-41bc-baed-961c8c88ccd3)
