@@ -1,3 +1,7 @@
+# Language #
+
+Bounce Boy is Written in C# as it plays well with Unity and we utilise Visual Studio 2019 to edit our code.
+
 # Coding Standard #
 
 Coding Standard for Bounce Boy is standard practice. As the game is written by inexperienced programmers we use multiple scripts for different functions in game as to make things simplier to comprehend.
