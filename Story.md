@@ -27,3 +27,8 @@ Bubbles Bouncer, younger sister of Ben Bouncer and the one who sets the games st
 Bubbles is a mischievous, carefree and brash person. She loves to put a splash of colour on things and has a bubbly personality, but if you get on her bad side you will see her temper. Often weilding her spray can not just as a creative tool but a weapon. 
 
 Bubbles spends a majority of the game being held captive by the main boss who taunts Ben Bouncer with her imprisonment. She was captured after spray painting a star icon on the side of the 'Wow Packages' warehouse and triggering an intruder alarm. But it is arguable the the boss is the main prisoner as Bubble taunts him and spray paints his metal plates from her cell to anger him.
+
+### Boss Render ###
+![Render 1](https://github.com/user-attachments/assets/7dd1180a-4495-42a6-95a5-a40b78a5e0d0)
+
+> Image is concept art and does not reflect final product
