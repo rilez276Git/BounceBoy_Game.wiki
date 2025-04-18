@@ -22,4 +22,12 @@ The code draws from the native unity imput system to register mouse and keyboard
 
 
 ![code 2](https://github.com/user-attachments/assets/ad1e4010-d02f-4172-8592-0bd7bf4b586a)
+> As underlined above
+
+The string "Fire1" triggers on left mouse press and etc. All inputs can be found in Unity Scene < Edit < Input Manager. Then the drop down menu will allow you to access the inputs and their string reference.
+
+![input](https://github.com/user-attachments/assets/b5dd0fa5-b69e-4092-911c-4159ed9228bf)
+> Image of Input Manager
+
+
 
