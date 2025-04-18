@@ -2,8 +2,8 @@
 This wiki will outline how the unity project is organised and structured.
 
 This will include; 
-- File and project structure
-- Naming conventions 
+- File and project structure.
+- Naming conventions.
 - Asset packages.
 
 ## Project Naming ##
