@@ -22,6 +22,7 @@ The design principles for level structure will be specified more in depth below 
 ## Bounce Boy Mechanics ##
 
 
+
 ## Enemy Mechanics ##
 
 ### Static Turret ###
