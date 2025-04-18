@@ -57,6 +57,10 @@ The main folders are divided into:
 - Materials
 - Scripts
 
+![folder](https://github.com/user-attachments/assets/bdfc02e1-0325-4850-90ef-5fbbb0713712)
+> Example above
+
+
 ### Assets Folder ###
 All 3D model assets, levels, characters.
 
