@@ -29,5 +29,10 @@ _code= #872c29_
 
 <img src="https://github.com/user-attachments/assets/ec0c9ae5-eeb0-4520-a55b-0ad914d17f86" width="100" height="100">
 
-![Untitled_Artwork (5)](https://github.com/user-attachments/assets/ec0c9ae5-eeb0-4520-a55b-0ad914d17f86)
-![Untitled_Artwork (6)](https://github.com/user-attachments/assets/fbe9c53b-922f-40d8-94dc-6cba8be16e59)
+_code = #521972_
+> describe that this colour is the third section and that the purple is to set apart the the rest of the tanks as they are higher priority 
+
+<img src="https://github.com/user-attachments/assets/fbe9c53b-922f-40d8-94dc-6cba8be16e59" width="100" height="100">
+
+_code = #949494_
+> This is the base metal colour of all of the tanks.
