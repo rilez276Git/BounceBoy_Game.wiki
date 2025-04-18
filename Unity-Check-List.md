@@ -29,7 +29,10 @@ This will be vital as some of the source code pulls from this camera package.
 
 ## Unity Project Hierachy ##
 
+When creating a game object in the hierarchy we always create an empty mesh and nest all components underneath. The name of the empty mesh should clearly outline the purpose of the object.
 
+![hierarchy](https://github.com/user-attachments/assets/20b6dba7-dde0-4d90-bf83-16303462b9ee)
+> The highlighted component above is an empty game object.
 
 
 
