@@ -1,7 +1,10 @@
 # Project Organisation #
 This wiki will outline how the unity project is organised and structured.
 
-This will include file and project structure, naming conventions and asset packages.
+This will include; 
+- File and project structure
+- Naming conventions 
+- Asset packages.
 
 ## Project Naming ##
 When we create a new project we call it build +1 previous build
