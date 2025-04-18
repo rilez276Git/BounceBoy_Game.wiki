@@ -6,6 +6,9 @@ This will include;
 - Naming conventions.
 - Asset packages.
 
+## Unity Version ##
+2022.1.7f
+
 ## Project Naming ##
 When we create a new project we call it build +1 previous build
 
