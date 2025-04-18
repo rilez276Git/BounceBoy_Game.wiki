@@ -27,5 +27,9 @@ This will be vital as some of the source code pulls from this camera package.
 ![Cinemachine](https://github.com/user-attachments/assets/d8c056b4-6028-4be1-88b9-82d2c3177a0b)
 > Cineamachine Package
 
+## Unity Project Hierachy ##
+
+
+
 
 
