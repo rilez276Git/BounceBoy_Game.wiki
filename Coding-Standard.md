@@ -15,3 +15,11 @@ The method is then tabbed out again to create a pyramid structure for ease of re
 ![code](https://github.com/user-attachments/assets/e4299bb8-c4dd-4fcc-a4cd-5575cacf36a4)
 
 > Example of our pyramid structure above
+
+# Unity Imput System #
+
+The code draws from the native unity imput system to register mouse and keyboard presses. The inputs have not been altered from their original settings in Unity as we just need them to draw triggers for our functions.
+
+
+![code 2](https://github.com/user-attachments/assets/ad1e4010-d02f-4172-8592-0bd7bf4b586a)
+
