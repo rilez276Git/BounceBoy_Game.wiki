@@ -25,6 +25,7 @@ _code = #3cacbe_
 
 
 <img src="https://github.com/user-attachments/assets/3e0dc491-535d-4e51-a8b7-afad2dd4aaa5" width="700" height="600">
+
 Our enemies more known as Mohawk Tanks are sharp rigid characters that the player has to defeat to proceed through the zones. 
 Their colour scheme is desaturated and boring, they seemingly blend into the environment making them hard to notice around sharp corners.
 They are angry little guys whose only purpose is to serve M.O.M and ensure Ben Bouncer does not reach his goals.
