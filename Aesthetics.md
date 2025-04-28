@@ -1,5 +1,9 @@
 # Aesthetics #
 ## Ben Bouncer ##
+ <img src="https://github.com/user-attachments/assets/382101ba-6bf4-49c1-a907-39933f97b3c3" width="700" height="600">
+
+Ben Bouncer, our bouncy boy stays true to his name with no hard edges. A cartoonish appearance that would be enjoyed by all ages. Every part of his design is round to heavily distinguish him from his enemies.
+
 > The colours of bounce boy 
 <img src="https://github.com/user-attachments/assets/f7789b63-3faf-41bc-baed-961c8c88ccd3" width="100" height="100">
 
@@ -14,8 +18,16 @@ _code = #ffffff_
 
 _code = #3cacbe_
 
-A chunk of text following with an image of bounce boy - talking about his roundness and his bright colour palette and how it contrasts with the enemy tanks 
+
+
+
 ## Enemy Tanks ##
+
+
+<img src="https://github.com/user-attachments/assets/3e0dc491-535d-4e51-a8b7-afad2dd4aaa5" width="700" height="600">
+
+
+
 > The colours of the enemy tanks 
 <img src="https://github.com/user-attachments/assets/09b46b63-9032-41dd-9fe7-89399cc4d25d" width="100" height="100">
 
