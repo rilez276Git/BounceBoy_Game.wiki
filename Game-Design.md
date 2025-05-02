@@ -27,7 +27,7 @@ The player can move Bounce Boy forward, back, left, and right along the horizont
 The player can make Bounce Boy dash in the direction he is currently moving by pressing the space bar. When dashing, bounce boy covers a significant distance quickly and is able to jump over gaps in the floor without falling in. 
 
 ### Kick ###
-Bounce Boy can deflect incoming projectiles (both enemy's and his own) by facing the incoming projectile and pressing the right mouse button. 
+Bounce boy can defensively kick away incoming projectiles. Bounce Boy can deflect incoming projectiles (both enemy's and his own) by facing the incoming projectile and pressing the right mouse button which executes the kick mechanic. The deflected projectile will travel back directly from the direction it came. The kick has a cool down function between kicks. This cool down time is displayed on the players HUD. 
 
 
 
