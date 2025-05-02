@@ -27,6 +27,9 @@ The player can move Bounce Boy forward, back, left, and right along the horizont
 The player can make Bounce Boy dash in the direction he is currently moving by pressing the space bar. When dashing, bounce boy covers a significant distance quickly and is able to jump over gaps in the floor without falling in. 
 
 ### Kick ###
+Bounce Boy can deflect incoming projectiles (both enemy's and his own) by facing the incoming projectile and pressing the right mouse button. 
+
+
 
 ### RTS Canon ###
 
