@@ -21,8 +21,10 @@ The design principles for level structure will be specified more in depth below 
 
 ## Bounce Boy Mechanics ##
 ### Movement ###
+The player can move Bounce Boy forward, back, left, and right along the horizontal axis using the WSAD keys respectively.
 
 ### Dash ###
+The player can make bounce boy dash in the direction he is currently moving along by pressing the space bar. When dashing, bounce boy covers a significant distance quickly and is able to jump over gaps in the floor without falling in. 
 
 ### Kick ###
 
