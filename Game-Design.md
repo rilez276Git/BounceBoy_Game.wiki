@@ -53,7 +53,7 @@ Bounce Boy takes damage if he is hit by any projectile (including his own projec
 The Static Turret is a stationary turret which cannot move from its fixed position. The Turret has a head with a canon which can rotate 360 degrees. When the player is in range, the turret will always aim and shoot at the player. The Static Turret's canon has a one second cool down between shots. The Static Turret's projectiles can bounce once before destroying itself on collision with second object. The Static Turret is destroyed when it is hit by any projectile (including Bounce Boy's and its own). 
 
 ### Hidden Turret ###
-The Hidden Turret operates exactly the same as the Static Turret described above aside from one key difference. The Hidden Turret has two states, deactivated and activated. The Hidden Turret always starts in the deactivated state. In the deactivated state, The Hidden Turret sits below the floor under an inconspicuous trap door. 
+The Hidden Turret operates exactly the same as the Static Turret described above aside from one key difference. The Hidden Turret has two states, deactivated and activated. The Hidden Turret always starts in the deactivated state. In the deactivated state, The Hidden Turret sits below the floor under an inconspicuous trap door. When Bounce Boy comes within close range of a Hidden Turret, it will enter its activated state. When the Hidden Turret enters its activated state, it springs from the floor and comes visible to the player. From here on in, the Hidden Turret functions the same way as the Static Turret. Once the Hidden Turret is in its Activated State, it will never revert back to its deactivated state.
 
 ### Mohawk Tanks ###
 
