@@ -32,6 +32,16 @@ Bounce boy can defensively kick away incoming projectiles. Bounce Boy can deflec
 
 
 ### RTS Canon ###
+Towards the end of the tutorial levels, Bounce Boy acquires the RTS (Return to Sender) Canon. The RTS Canon is a personal use, shoulder rested canon which fires WOW packages at lethal velocity. The RTS canon requires a charge up before firing its package projectiles. To charge up the RTS Canon, players hold down the left mouse button. Packages fired from the RTS canon have the ability the bounce off walls and solid services and always travels along the horizontal axis. The amount of times a package projectile bounces before breaking is determined by the length of time the charge up phase is held.
+
+Number of bounces per charge up time:
+
+- If charge time is held for:           (all numbers in seconds)
+    - 0 < Charge Time < 1: No projectile fired (charge time insufficient).
+    - 1 < Charge Time < 2: Projectile fired, one bounce.
+    - 2 < Charge Time < 3: Projectile fired, two bounces.
+    - 3 < Charge time: Projectile fired, three bounces.
+
 
 ### Damage ###
 
