@@ -92,9 +92,12 @@ Fabricators refer to machines which spawn endless amounts of mobile enemies for 
 
 Bounce Boy's in game UI features:
 
--
+- A kick (currently block) cool down.
+- A Charge up bar for the RTS Canon.
+- A cool down bar for the RTS Canon.
+- A dash cool down.
 
-** UI is currently place holder and is subject to change **
+** Game UI is currently place holder and is subject to change **
 
 
 
