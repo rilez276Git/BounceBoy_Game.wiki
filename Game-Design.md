@@ -73,18 +73,28 @@ The Splitter Tank is very similar to the Mohawk Tank with a few key differences.
 Conveyer Belts in Bounce Boy act the same as real life conveyer belts. When above ground, conveyer belts appear as rectangular prisms with rounded ends. Conveyer belts in Bounce Boy do not change position. Usually situated at ground level, any object that sits on top of a conveyer belt will move in the direction that the belt is moving. The conveyer belt can operate at different speeds depending on the needs of the level.
 
 ### Switches ###
-Switches 
+Switches in Bounce Boy are used to activate various mechanisms. Once toggled on, switches will stay on until toggled off, and vice versa. The switch can be toggled by shooting projectiles at it. All projectiles (including enemies) can toggle switches. The appearance of a switch is very similar to that of a old timey train junction controller lever. 
 
 ### Buttons ###
+Much like Switches, Buttons are also used to activate mechanisms. Buttons are also activated by firing projectiles at them (both Bounce Boy's and enemies). Unlike Switches, Buttons will only stay activated for a limited period of time once triggered. After this time, the button resets back to its deactivated state. 
 
 ### Doors ###
+Doors in Bounce Boy are used to seperate the different sections in levels. Doors can be opened in levels by players triggering collision boxes, activating switch and button puzzles or, clearing a room of enemies (which ever condition is required by the game). To force progression through levels, doors will generally shut behind players as they enter a new room. 
 
 ### Exploding Objects ###
+Some static objects in Bounce Boy have the ability to explode when hit with projectiles. These objects can be identified by having a primarily red colour scheme (shocker we know!). Any enemies, players or destructible objects in the immediate vicinity of an exploding object will take damage and be destroyed. Exploding objects can either be used as an offensive opportunity (such as shooting them to blow up nearby enemies) or as a level progression tool (eg shooting an exploding object to clear other objects blocking a hallway). 
 
 ### Fabricators ###
+Fabricators refer to machines which spawn endless amounts of mobile enemies for Bounce Boy to fight in levels. Fabricators are always located on walls at floor level. Fabricators produce an endless amount of enemies, one at a time, in between cool down periods. The length of the cool down period between spawns varies based on the level's needs. Fabricators have the ability to spawn both Mohawk and Splitter Tanks and will alternate between the two in a random fashion.  Fabricators can be shut down by shooting projectiles at the control panel located next to them. 
 
-## UI ##
-something about UI being place holder *********************
+## In Game UI ##
+
+
+Bounce Boy's in game UI features:
+
+-
+
+** UI is currently place holder and is subject to change **
 
 
 
