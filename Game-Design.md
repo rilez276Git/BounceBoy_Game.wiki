@@ -56,6 +56,7 @@ The Static Turret is a stationary turret which cannot move from its fixed positi
 The Hidden Turret operates exactly the same as the Static Turret described above aside from one key difference. The Hidden Turret has two states, deactivated and activated. The Hidden Turret always starts in the deactivated state. In the deactivated state, The Hidden Turret sits below the floor under an inconspicuous trap door. When Bounce Boy comes within close range of a Hidden Turret, it will enter its activated state. When the Hidden Turret enters its activated state, it springs from the floor and comes visible to the player. From here on in, the Hidden Turret functions the same way as the Static Turret. Once the Hidden Turret is in its Activated State, it will never revert back to its deactivated state.
 
 ### Mohawk Tanks ###
+The Mohawk Tanks are the most common moving enemy type. Mohawk Tanks are able to move on the horizontal axis. They do not have a dash or jump ability. When in range of their sensors, Mohawk Tanks will always move towards and fire at Bounce Boy. To stop them from overcrowding Bounce Boy, the tanks will always stop a short distance away from Bounce Boy. 
 
 ### Splitter Tank ### 
 
