@@ -64,10 +64,16 @@ The Splitter Tank is very similar to the Mohawk Tank with a few key differences.
 ## Level Design ##
 
 ### Core Principles ###
+- Each level is completely flat and has no changes in elevation i.e. no ramps or lifts up and down.
+- The walls of each level run directly north to south or, east to west or, on a 45 degree angle relevant to the first two mentioned angles.  
+- As players move through levels, they will always progress in a combination of north, west and east directions. Players will never be ushered to move back in the south direction from where they came. 
+- The walls of each level must be extruded high enough so that they are above the camera's perspective. the player should never seen the top of a wall in game. 
 
 ### Conveyer Belts ###
+Conveyer Belts in Bounce Boy act the same as real life conveyer belts. When above ground, conveyer belts appear as rectangular prisms with rounded ends. Conveyer belts in Bounce Boy do not change position. Usually situated at ground level, any object that sits on top of a conveyer belt will move in the direction that the belt is moving. The conveyer belt can operate at different speeds depending on the needs of the level.
 
 ### Switches ###
+Switches 
 
 ### Buttons ###
 
