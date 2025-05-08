@@ -8,6 +8,7 @@ With the character models and visual language used, Bounce Boy wants to ensure t
 
 ## Ben Bouncer ##
  <img src="https://github.com/user-attachments/assets/382101ba-6bf4-49c1-a907-39933f97b3c3" width="700" height="600">
+<img src="https://github.com/user-attachments/assets/e11d1a8e-9317-49af-a2d5-e86e7281e2a8" width="960" height="540"> 
 
 Ben Bouncer, our bouncy boy stays true to his name as his design is free of hard edges or sharp angles, giving him a distinct cartoonish appearance that would be enjoyed by all ages. Ben Bouncer stands out with his  bright and vibrate colour scheme contrasting against the dull and ominous tones of the environment as well as his enemies. His spherical silhouette serves to heavily distinguish him from his  angular enemies. Exploring the world like a personified beacon of hope in hopes of saving his sister.
 
@@ -30,8 +31,10 @@ _code = #3cacbe_
 
 ## Enemy Tanks ##
 
-
 <img src="https://github.com/user-attachments/assets/3e0dc491-535d-4e51-a8b7-afad2dd4aaa5" width="700" height="600">
+<img src="https://github.com/user-attachments/assets/c51db6d5-02a2-45cb-a1de-4c4a2976d5d1" width="960" height="540">
+
+
 
 The enemies more known as Mohawk Tanks are sharp rigid characters that are the primary obstacles in Ben Bouncer's journey. Their angular, aggressive forms paired with the muted, desaturated colour scheme, gives them a cold and menacing presence. They seemingly blend into the environment, waiting around to ambush the unsuspecting player. They are angry little guys whose sole purpose  is to serve M.O.M and ensure Ben Bouncer does not achieve his mission. 
 
