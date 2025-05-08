@@ -49,7 +49,11 @@ Example:
 * Mush_Texture_Turret
 
 # Script #
+* Aiden_EnemyMovement.cs
+* Aiden_GameOver.cs
 
+* Aiden_PlayerKill.cs
+* Aiden_MousePosition.cs
 
 # UnityProject # 
 
