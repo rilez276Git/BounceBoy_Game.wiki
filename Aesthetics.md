@@ -1,8 +1,15 @@
 # Aesthetics #
+Bounce Boy adopts a low poly art style with consistency across the main character Ben Bouncer and the Enemy Tanks known as Mohawk Tanks. 
+
+Across the board the game keeps a relatively small polygon count to define its playful and lighthearted tone. 
+
+With the character models and visual language used, Bounce Boy wants to ensure that players experience a fun and immersive world with its personality that shines through the simplicity of the game.
+
+
 ## Ben Bouncer ##
  <img src="https://github.com/user-attachments/assets/382101ba-6bf4-49c1-a907-39933f97b3c3" width="700" height="600">
 
-Ben Bouncer, our bouncy boy stays true to his name with no hard edges. A cartoonish appearance that would be enjoyed by all ages. His colour scheme is bright and vibrant in contrast with his dark surroundings. Every part of his design is round to heavily distinguish him from his enemies. Exploring the world like a personified beacon of hope in hopes of saving his sister. 
+Ben Bouncer, our bouncy boy stays true to his name as his design is free of hard edges or sharp angles, giving him a distinct cartoonish appearance that would be enjoyed by all ages. Ben Bouncer stands out with his  bright and vibrate colour scheme contrasting against the dull and ominous tones of the environment as well as his enemies. His spherical silhouette serves to heavily distinguish him from his  angular enemies. Exploring the world like a personified beacon of hope in hopes of saving his sister.
 
 > The colours of bounce boy 
 <img src="https://github.com/user-attachments/assets/f7789b63-3faf-41bc-baed-961c8c88ccd3" width="100" height="100">
@@ -26,9 +33,7 @@ _code = #3cacbe_
 
 <img src="https://github.com/user-attachments/assets/3e0dc491-535d-4e51-a8b7-afad2dd4aaa5" width="700" height="600">
 
-Our enemies more known as Mohawk Tanks are sharp rigid characters that the player has to defeat to proceed through the zones. 
-Their colour scheme is desaturated and boring, they seemingly blend into the environment making them hard to notice around sharp corners.
-They are angry little guys whose only purpose is to serve M.O.M and ensure Ben Bouncer does not reach his goals.
+The enemies more known as Mohawk Tanks are sharp rigid characters that are the primary obstacles in Ben Bouncer's journey. Their angular, aggressive forms paired with the muted, desaturated colour scheme, gives them a cold and menacing presence. They seemingly blend into the environment, waiting around to ambush the unsuspecting player. They are angry little guys whose sole purpose  is to serve M.O.M and ensure Ben Bouncer does not achieve his mission. 
 
 
 > The colours of the enemy tanks 
@@ -51,3 +56,5 @@ _code = #521972_
 
 _code = #949494_
 > This is the base metal colour of all of the tanks.
+
+Where Ben Bouncer symbolises hope and freedom, the Mohawk Tanks present control and are the mechanical enforcers of the world.
