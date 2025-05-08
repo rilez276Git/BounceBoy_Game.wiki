@@ -1,7 +1,7 @@
 # Naming Standards #
 We follow a standard naming convention for all areas 
 
-Example: '
+Example: 
 Name_Area_Specify
 
 For multiple files under the same category, it would be 
