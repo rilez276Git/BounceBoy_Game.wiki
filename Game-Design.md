@@ -69,7 +69,7 @@ The Splitter Tank is very similar to the Mohawk Tank with a few key differences.
 - As players move through levels, they will always progress in a combination of north, west and east directions. Players will never be ushered to move back in the south direction from where they came. 
 - The walls of each level must be extruded high enough so that they are above the camera's perspective. the player should never seen the top of a wall in game. 
 
-![Aiden_LevelDesign_Example wall structure](https://github.com/user-attachments/assets/c101e5e5-2162-49a2-a4cb-113d4f777cef)
+![Aiden_LevelDesign_Example wall structure](https://github.com/user-attachments/assets/35779728-d8f4-4806-9984-0cafb73acb8b)
 > Small map example demonstrating accepted wall angles
 
 ### Conveyer Belts ###
