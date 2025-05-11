@@ -66,6 +66,8 @@ The Hidden Turret operates exactly the same as the Static Turret described above
 ### Mohawk Tanks ###
 The Mohawk Tanks are the most common moving enemy type. Mohawk Tanks are only able to move on the horizontal axis. They do not have a dash or jump ability. Much like Turrets, the Mohawk Tank will be destroyed when hit by any projectile (whether it be their own, a comrades, or Bounce Boy's). The Mohawk Tank has a single, forward facing fixed canon which can fire one projectile at a time in between a one second cool down. Projectiles fired by the Mohawk Tank can bounce once. When in range of their sensors, Mohawk Tanks will always move towards and fire at Bounce Boy. To stop them from overcrowding Bounce Boy, the tanks will always stop a short distance away from Bounce Boy. 
 
+<img src="https://github.com/user-attachments/assets/c51db6d5-02a2-45cb-a1de-4c4a2976d5d1" width="960" height="540">
+
 > Back row: Mohawk Tank Models. Front Row: Turret Models.
 
 ### Splitter Tank ### 
