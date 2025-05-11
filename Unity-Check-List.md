@@ -97,10 +97,10 @@ The following is a rough guide for polycount reference (all numbers in tris):
 ## Texture Sizing ##
 Texture set sizing is as follows:
 
-- Bounce Boy:
-- RTS Canon:
-- Tank:
-- Turret
+- Bounce Boy: 2042x2042
+- RTS Canon: 2042x2042
+- Tank: 2042x2042
+- Turret 2042x2042
 
 
 
