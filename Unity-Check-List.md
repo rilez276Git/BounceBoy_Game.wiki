@@ -84,6 +84,24 @@ All scripts are to be stored here.
 > Example of Scripts inside Scripts folder
 
 
+## Poly Count ##
+The following is a rough guide for polycount reference (all numbers in tris):
+
+- Bounce Boy: 7,500 - 10,000 (Currently at 7584. Poly count may increase during future bounce physics testing).
+- RTS Canon: 2500 (Achieves smooth rounded silhouette).
+- Tank: 2,500 (Divert most tris into tank tracks. This achieves nice curving silhouette and clean deformation during animation).
+- Turret: 250 (No deformation needed. Save tri count in this area).
+ 
+
+
+## Texture Sizing ##
+Texture set sizing is as follows:
+
+- Bounce Boy:
+- RTS Canon:
+- Tank:
+- Turret
+
 
 
 
