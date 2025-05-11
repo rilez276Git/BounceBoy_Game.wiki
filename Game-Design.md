@@ -56,7 +56,7 @@ Bounce Boy takes damage if he is hit by any projectile (including his own projec
 ### Static Turret ###
 The Static Turret is a stationary turret which cannot move from its fixed position. The Turret has a head with a canon which can rotate 360 degrees. When the player is in range, the turret will always aim and shoot at the player. The Static Turret's canon has a one second cool down between shots. The Static Turret's projectiles can bounce once before destroying itself on collision with second object. The Static Turret is destroyed when it is hit by any projectile (including Bounce Boy's and its own). 
 
-> Static Turret Model
+> Static Turret Model Seen Below Under Mohawk Tanks
 
 ### Hidden Turret ###
 The Hidden Turret operates exactly the same as the Static Turret described above aside from one key difference. The Hidden Turret has two states, deactivated and activated. The Hidden Turret always starts in the deactivated state. In the deactivated state, The Hidden Turret sits below the floor under an inconspicuous trap door. When Bounce Boy comes within close range of a Hidden Turret, it will enter its activated state. When the Hidden Turret enters its activated state, it springs from the floor and comes visible to the player. From here on in, the Hidden Turret functions the same way as the Static Turret. Once the Hidden Turret is in its Activated State, it will never revert back to its deactivated state.
@@ -66,7 +66,7 @@ The Hidden Turret operates exactly the same as the Static Turret described above
 ### Mohawk Tanks ###
 The Mohawk Tanks are the most common moving enemy type. Mohawk Tanks are only able to move on the horizontal axis. They do not have a dash or jump ability. Much like Turrets, the Mohawk Tank will be destroyed when hit by any projectile (whether it be their own, a comrades, or Bounce Boy's). The Mohawk Tank has a single, forward facing fixed canon which can fire one projectile at a time in between a one second cool down. Projectiles fired by the Mohawk Tank can bounce once. When in range of their sensors, Mohawk Tanks will always move towards and fire at Bounce Boy. To stop them from overcrowding Bounce Boy, the tanks will always stop a short distance away from Bounce Boy. 
 
-> Mohawk Tank Model
+> Back row: Mohawk Tank Models. Front Row: Turret Models.
 
 ### Splitter Tank ### 
 The Splitter Tank is very similar to the Mohawk Tank with a few key differences. Much like the Mohawk Tank, the splitter tank can move in any direction along the horizontal axis, and will be destroyed when hit by any projectile. Splitter Tanks will also always move towards Bounce Boy and stop at a close range distance away. However, unlike Mohawk Tanks, Splitter Tanks feature two fixed canon barrels; one barrel faces forward left at 45 degrees, and the other forward right on 45 degrees. The barrels each fire independently and staggered from one another. Each barrel respectively has a one second cool down before firing again. Each projectile fired can bounce once. 
