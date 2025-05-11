@@ -87,15 +87,21 @@ The Splitter Tank is very similar to the Mohawk Tank with a few key differences.
 ### Conveyer Belts ###
 Conveyer Belts in Bounce Boy act the same as real life conveyer belts. When above ground, conveyer belts appear as rectangular prisms with rounded ends. Conveyer belts in Bounce Boy do not change position. Usually situated at ground level, any object that sits on top of a conveyer belt will move in the direction that the belt is moving. The conveyer belt can operate at different speeds depending on the needs of the level.
 
-> Conveyer Belt Model.
+![Screenshot 2025-05-11 174928](https://github.com/user-attachments/assets/a68e159c-58f3-478e-ace0-8394945e0c5e)
+
+> Several Purple Conveyer Belt Models Shown in the Floor
 
 ### Switches ###
 Switches in Bounce Boy are used to activate various mechanisms. Once toggled on, switches will stay on until toggled off, and vice versa. The switch can be toggled by shooting projectiles at it. All projectiles (including enemies) can toggle switches. The appearance of a switch is very similar to that of a old timey train junction controller lever. 
+
+![Screenshot 2025-05-11 175207](https://github.com/user-attachments/assets/4d54df65-c700-425e-8bbf-cc0d4f535090)
 
 > Switch Model.
 
 ### Buttons ###
 Much like Switches, Buttons are also used to activate mechanisms. Buttons are also activated by firing projectiles at them (both Bounce Boy's and enemies). Unlike Switches, Buttons will only stay activated for a limited period of time once triggered. After this time, the button resets back to its deactivated state. 
+
+![Screenshot 2025-05-11 175049](https://github.com/user-attachments/assets/c603add1-02f4-4e4a-8074-1d09e16e6076)
 
 > Button Model.
 
@@ -108,7 +114,9 @@ Some static objects in Bounce Boy have the ability to explode when hit with proj
 ### Fabricators ###
 Fabricators refer to machines which spawn endless amounts of mobile enemies for Bounce Boy to fight in levels. Fabricators are always located on walls at floor level. Fabricators produce an endless amount of enemies, one at a time, in between cool down periods. The length of the cool down period between spawns varies based on the level's needs. Fabricators have the ability to spawn both Mohawk and Splitter Tanks and will alternate between the two in a random fashion.  Fabricators can be shut down by shooting projectiles at the control panel located next to them. 
 
-> Fabricator Model.
+![Screenshot 2025-05-11 175110](https://github.com/user-attachments/assets/8ac222f6-d24e-4856-b86f-0d5b6678b298)
+
+> Pink Fabricator Fabricator Model which has just produced a placeholder Mohawk Tank.
 
 ## In Game UI ##
 
