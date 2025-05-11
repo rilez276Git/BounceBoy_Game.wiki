@@ -131,6 +131,7 @@ Bounce Boy's in game UI features:
 - A dash cool down.
 
 ** Game UI is currently place holder and is subject to change **
+![Screenshot 2025-05-11 175754](https://github.com/user-attachments/assets/89ae8d99-5f6c-415d-94e3-adf53882a2ce)
 
 > Current UI Placeholder.
 
