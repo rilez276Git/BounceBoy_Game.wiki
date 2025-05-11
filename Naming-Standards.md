@@ -61,6 +61,3 @@ Example:
 * Aiden_UnityProject_Build11.unitypackage 
 * Aiden_UnityProject_Scene1.uniypackage
 
-
-
-# Animation #
