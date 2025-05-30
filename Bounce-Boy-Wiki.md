@@ -10,4 +10,4 @@ Welcome to the BounceBoy_Game wiki!
 * [Coding Standard](https://github.com/rilez276Git/BounceBoy_Game/wiki/Coding-Standard)
 * [Unity Check List](https://github.com/rilez276Git/BounceBoy_Game/wiki/Unity-Check-List)
 * [First Five Minutes](https://github.com/rilez276Git/BounceBoy_Game/wiki/_new)
-* [Post Mortem](https://github.com/rilez276Git/BounceBoy_Game/wiki/_new)
+* [Post Mortem](https://github.com/rilez276Git/BounceBoy_Game/wiki/Post-Mortem)
