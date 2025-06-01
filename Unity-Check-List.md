@@ -39,6 +39,8 @@ Then in the search bar type "Universal RP" and install the Package.
 
 Then follow the steps in the video below to properly set up Universal RP. The textures in this project will all appear bright pink unless this package is installed and correctly set up. 
 
+https://www.youtube.com/watch?v=zZbcg-7JdaU&ab_channel=MichaelsGameLab
+
 ![Universal RP](https://github.com/user-attachments/assets/5b6c954d-13b4-4e73-8be8-0b5929001aa0)
 > Universal RP Package
 
