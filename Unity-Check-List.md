@@ -23,12 +23,21 @@ The Unity Project uses Cinemachine. You have to install the Asset Package by goi
 
 This will open the Package Manager window. Under the tab "Packages : In Project" open the drop down bar and select "Unity Registry".
 
-Then in the search bar type "Cinemachine" and instal the Package.
+Then in the search bar type "Cinemachine" and install the Package.
 
 This will be vital as some of the source code pulls from this camera package.
 
 ![Cinemachine](https://github.com/user-attachments/assets/d8c056b4-6028-4be1-88b9-82d2c3177a0b)
 > Cineamachine Package
+
+### Universal RP ###
+The Unity Project uses Universal RP. You have to install the Asset Package by going into your unity scene < Window < Package Manager.
+
+This will open the Package Manager window. Under the tab "Packages : In Project" open the drop down bar and select "Unity Registry".
+
+Then in the search bar type "Universal RP" and install the Package.
+
+Then follow the steps in the video below to properly set up Universal RP. The textures in this project will all appear bright pink unless this package is installed and correctly set up. 
 
 ## Unity Project Hierachy ##
 
