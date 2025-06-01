@@ -28,7 +28,7 @@ Then in the search bar type "Cinemachine" and install the Package.
 This will be vital as some of the source code pulls from this camera package.
 
 ![Cinemachine](https://github.com/user-attachments/assets/d8c056b4-6028-4be1-88b9-82d2c3177a0b)
-> Cineamachine Package
+> Cinemachine Package
 
 ### Universal RP ###
 The Unity Project uses Universal RP. You have to install the Asset Package by going into your unity scene < Window < Package Manager.
