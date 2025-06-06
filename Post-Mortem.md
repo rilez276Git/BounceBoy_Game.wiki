@@ -1,4 +1,4 @@
-What went well:
+# What went well #
 
 Smaller team meant communication was easier, more effective
 We hit the ground running and began asset development early. Such as models and level layout
@@ -9,7 +9,7 @@ BB model, Enemy models and textures
 Level design and models
 Programming
 
-What didn't go so well:
+# What didn't go so well #
 
 We didn't complete the full vertical slice as we missed 1 enemy type
 Failed to upkeep Trello
@@ -18,7 +18,7 @@ Bouncing projectiles could be more intuitive
 Failed to eradicate launch bug before testing
 feature creep
 
-What would we do differently:
+# What would we do differently #
 
 Create a character sheet to nail BB's design
 Experiment with environment art
