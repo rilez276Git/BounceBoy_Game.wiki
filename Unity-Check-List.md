@@ -9,6 +9,9 @@ This will include;
 ## Unity Version ##
 2022.1.7f
 
+## Project Type ##
+3D (Built-In Render Pipeline)
+
 ## Project Naming ##
 When we create a new project we call it build +1 previous build
 
