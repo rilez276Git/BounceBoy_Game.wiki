@@ -21,7 +21,7 @@ When we create a new project we call it build +1 previous build
 
 ## Required Packages ##
 
-### Cinamachine ###
+### Cinemachine ###
 The Unity Project uses Cinemachine. You have to install the Asset Package by going into your unity scene < Window < Package Manager
 
 This will open the Package Manager window. Under the tab "Packages : In Project" open the drop down bar and select "Unity Registry".
